@@ -7,6 +7,7 @@
 | ✅ تكليف (إدارة مهام الفرق) | 4.0 | [أندرويد](https://github.com/akmtecno/apps/releases/latest/download/Takleef.apk) · [نسخة الويب](https://akmtaskspro.web.app) |
 | 🛡️ حاجب الإعلانات | 1.1 | [أندرويد](https://github.com/akmtecno/apps/releases/latest/download/AdBlocker.apk) |
 | 📊 متتبع البيانات | 1.4 | [أندرويد](https://github.com/akmtecno/apps/releases/latest/download/DataTracker.apk) |
+| 🌱 أثر (متتبع عادات) | 2.0 | [أندرويد](https://github.com/akmtecno/apps/releases/latest/download/Athar.apk) |
 
 التطبيقات مجانية، والمزايا الإضافية (Pro) تحتاج كود تفعيل. للتواصل:
 [واتساب](https://api.whatsapp.com/message/373PEGVXLMTVN1?autoload=1&app_absent=0) ·
